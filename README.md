@@ -137,14 +137,10 @@ Resultados finales
 1 AND 0 = 0
 1 AND 1 = 1
 
-```
-
 0 OR 0 = 0
 0 OR 1 = 1
 1 OR 0 = 1
 1 OR 1 = 1
-
-```
 
 0 NAND 0 = 1
 0 NAND 1 = 1
